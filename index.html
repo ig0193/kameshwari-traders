@@ -5,11 +5,11 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Kameshwari Traders — Iron &amp; Steel, Akhnoor, Jammu</title>
   <meta name="description" content="Kameshwari Traders — trusted supplier of iron and steel in Akhnoor, Jammu. TMT bars, structural steel, pipes, sheets, binding wire and more." />
-  <meta name="theme-color" content="#0e0f12" />
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%230e0f12'/><text x='50%25' y='56%25' text-anchor='middle' dominant-baseline='middle' font-family='Georgia,serif' font-size='34' fill='%23e8a54b'>K</text></svg>" />
+  <meta name="theme-color" content="#ffffff" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%230b1220'/><text x='50%25' y='56%25' text-anchor='middle' dominant-baseline='middle' font-family='Arial' font-weight='800' font-size='32' fill='white'>K</text></svg>" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="css/style.css" />
 </head>
 <body>
@@ -23,14 +23,14 @@
   <header class="nav" id="nav">
     <a href="#home" class="nav__brand">
       <span class="nav__logo">K</span>
-      <span class="nav__name">Kameshwari <em>Traders</em></span>
+      <span class="nav__name">Kameshwari <span>Traders</span></span>
     </a>
     <nav class="nav__links" id="navLinks">
       <a href="#about">About</a>
       <a href="#products">Products</a>
       <a href="#why">Why Us</a>
       <a href="#visit">Visit</a>
-      <a href="#contact" class="btn btn--small">Get a Quote</a>
+      <a href="#contact" class="btn btn--small">Get a quote</a>
     </nav>
     <button class="nav__toggle" id="navToggle" aria-label="Open menu"><span></span><span></span></button>
   </header>
@@ -38,32 +38,55 @@
   <main>
     <!-- Hero -->
     <section class="hero" id="home">
-      <canvas id="sparks" class="hero__sparks"></canvas>
-      <div class="hero__grid" aria-hidden="true"></div>
-      <div class="hero__content">
-        <p class="eyebrow reveal">Akhnoor · Jammu &amp; Kashmir</p>
-        <h1 class="hero__title">
-          <span class="line"><span>Forged in</span></span>
-          <span class="line"><span><em>trust.</em> Built</span></span>
-          <span class="line"><span>to last.</span></span>
-        </h1>
-        <p class="hero__sub reveal" data-delay="600">
-          Kameshwari Traders supplies quality iron and steel for homes, shops and
-          construction projects across Akhnoor and the Jammu region.
-        </p>
-        <div class="hero__cta reveal" data-delay="800">
-          <a href="#products" class="btn">Explore Products</a>
-          <a href="#contact" class="btn btn--ghost">Request a Quote <span class="arrow">→</span></a>
+      <div class="hero__bg" aria-hidden="true"><span class="blob blob--1"></span><span class="blob blob--2"></span><div class="hero__grid"></div></div>
+      <div class="container hero__inner">
+        <div class="hero__content">
+          <p class="pill hero-in" style="--d:.1s"><span class="pill__dot"></span>Iron &amp; Steel · Akhnoor, Jammu</p>
+          <h1 class="hero__title">
+            <span class="line"><span>Steel you can</span></span>
+            <span class="line"><span><span class="grad">build on.</span></span></span>
+          </h1>
+          <p class="hero__sub hero-in" style="--d:.5s">
+            Kameshwari Traders supplies quality iron and steel for homes, shops and
+            construction projects across Akhnoor and the Jammu region.
+          </p>
+          <div class="hero__cta hero-in" style="--d:.65s">
+            <a href="#products" class="btn">Explore products <span class="arrow">→</span></a>
+            <a href="#contact" class="btn btn--ghost">Request a quote</a>
+          </div>
+        </div>
+        <div class="hero__visual hero-in" style="--d:.35s" aria-hidden="true">
+          <div class="stage">
+            <div class="stage__panel">
+              <svg viewBox="0 0 400 400" class="stage__svg">
+                <defs>
+                  <linearGradient id="rod" x1="0" x2="0" y1="0" y2="1">
+                    <stop offset="0" stop-color="#e6ebf2"/><stop offset=".45" stop-color="#9aa6b8"/><stop offset="1" stop-color="#5b6779"/>
+                  </linearGradient>
+                </defs>
+                <g class="rods">
+                  <rect x="40" y="120" width="320" height="18" rx="9" fill="url(#rod)"/>
+                  <rect x="40" y="150" width="320" height="18" rx="9" fill="url(#rod)"/>
+                  <rect x="40" y="180" width="320" height="18" rx="9" fill="url(#rod)"/>
+                  <rect x="40" y="210" width="320" height="18" rx="9" fill="url(#rod)"/>
+                  <rect x="40" y="240" width="320" height="18" rx="9" fill="url(#rod)"/>
+                  <rect x="40" y="270" width="320" height="18" rx="9" fill="url(#rod)"/>
+                </g>
+              </svg>
+            </div>
+            <div class="float float--1"><span class="float__ico">▤</span><div><strong>TMT Bars</strong><small>All common sizes</small></div></div>
+            <div class="float float--2"><span class="float__ico">⌶</span><div><strong>Structural Steel</strong><small>Angles · Channels · Beams</small></div></div>
+            <div class="float float--3"><span class="float__ico">✓</span><div><strong>Honest weight</strong><small>Fair, transparent rates</small></div></div>
+          </div>
         </div>
       </div>
-      <a href="#about" class="hero__scroll" aria-label="Scroll down"><span></span></a>
     </section>
 
     <!-- Marquee -->
     <div class="marquee" aria-hidden="true">
       <div class="marquee__track">
-        <span>TMT Bars</span><i>✦</i><span>Angles</span><i>✦</i><span>Channels</span><i>✦</i><span>Beams</span><i>✦</i><span>MS Pipes</span><i>✦</i><span>Sheets &amp; Plates</span><i>✦</i><span>Binding Wire</span><i>✦</i><span>Roofing Sheets</span><i>✦</i>
-        <span>TMT Bars</span><i>✦</i><span>Angles</span><i>✦</i><span>Channels</span><i>✦</i><span>Beams</span><i>✦</i><span>MS Pipes</span><i>✦</i><span>Sheets &amp; Plates</span><i>✦</i><span>Binding Wire</span><i>✦</i><span>Roofing Sheets</span><i>✦</i>
+        <span>TMT Bars</span><i>/</i><span>Angles</span><i>/</i><span>Channels</span><i>/</i><span>Beams</span><i>/</i><span>MS Pipes</span><i>/</i><span>Sheets &amp; Plates</span><i>/</i><span>Binding Wire</span><i>/</i><span>Roofing Sheets</span><i>/</i>
+        <span>TMT Bars</span><i>/</i><span>Angles</span><i>/</i><span>Channels</span><i>/</i><span>Beams</span><i>/</i><span>MS Pipes</span><i>/</i><span>Sheets &amp; Plates</span><i>/</i><span>Binding Wire</span><i>/</i><span>Roofing Sheets</span><i>/</i>
       </div>
     </div>
 
@@ -80,8 +103,8 @@
                   <stop offset="1" stop-color="#2a2e35"/>
                 </linearGradient>
                 <linearGradient id="glow" x1="0" x2="0" y1="0" y2="1">
-                  <stop offset="0" stop-color="#e8a54b" stop-opacity=".9"/>
-                  <stop offset="1" stop-color="#c2410c" stop-opacity=".2"/>
+                  <stop offset="0" stop-color="#5b8cff" stop-opacity=".9"/>
+                  <stop offset="1" stop-color="#2f6bff" stop-opacity=".15"/>
                 </linearGradient>
               </defs>
               <!-- stacked bars -->
@@ -108,7 +131,7 @@
         </div>
         <div class="about__text">
           <p class="eyebrow reveal">Our Story</p>
-          <h2 class="title reveal">A family business,<br/><em>built on steel.</em></h2>
+          <h2 class="title reveal">A family business,<br/><span class="accent">built on steel.</span></h2>
           <p class="reveal">
             Kameshwari Traders is a family-run iron and steel business in Akhnoor, Jammu.
             We supply builders, contractors, fabricators and homeowners with the material
@@ -133,7 +156,7 @@
       <div class="container">
         <div class="section__head">
           <p class="eyebrow reveal">What We Supply</p>
-          <h2 class="title reveal">Iron &amp; steel for <em>every build.</em></h2>
+          <h2 class="title reveal">Iron &amp; steel for <span class="accent">every build.</span></h2>
           <p class="section__lead reveal">From the foundation to the roof, we have the steel you need. Ask us for sizes, grades and current rates.</p>
         </div>
         <div class="cards">
@@ -194,7 +217,7 @@
       <div class="container">
         <div class="section__head section__head--light">
           <p class="eyebrow reveal">Why Kameshwari</p>
-          <h2 class="title reveal">The strength behind <em>your structure.</em></h2>
+          <h2 class="title reveal">The strength behind <span class="accent">your structure.</span></h2>
         </div>
         <div class="why__grid">
           <div class="why__item reveal">
@@ -225,7 +248,7 @@
     <section class="quote">
       <div class="container">
         <blockquote class="quote__text reveal">
-          “Every building begins with a promise of strength. <em>We make sure it's kept.</em>”
+          Every building begins with a promise of strength. <span class="grad">We make sure it's kept.</span>
         </blockquote>
       </div>
     </section>
@@ -235,7 +258,7 @@
       <div class="container visit__grid">
         <div class="visit__info">
           <p class="eyebrow reveal">Visit Us</p>
-          <h2 class="title reveal">Come see us in <em>Akhnoor.</em></h2>
+          <h2 class="title reveal">Come see us in <span class="accent">Akhnoor.</span></h2>
           <div class="visit__rows">
             <div class="visit__row reveal">
               <span class="visit__label">Address</span>
@@ -268,7 +291,7 @@
       <div class="container contact__grid">
         <div>
           <p class="eyebrow reveal">Get in Touch</p>
-          <h2 class="title reveal">Tell us what <em>you're building.</em></h2>
+          <h2 class="title reveal">Tell us what <span class="accent">you're building.</span></h2>
           <p class="reveal">Share your requirement and we'll get back with availability and the best rate. The form opens WhatsApp with your message ready to send.</p>
           <div class="contact__quick reveal">
             <a class="chip" data-config-href="whatsappUrl" target="_blank" rel="noopener">WhatsApp</a>

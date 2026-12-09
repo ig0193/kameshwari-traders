@@ -15,9 +15,11 @@
   document.getElementById("year").textContent = new Date().getFullYear();
 
   /* ---------- Loader ---------- */
-  window.addEventListener("load", () => {
-    setTimeout(() => document.body.classList.add("is-loaded"), reduceMotion ? 0 : 900);
-  });
+  const reveal = () => document.body.classList.add("is-loaded");
+  (document.fonts ? document.fonts.ready : Promise.resolve()).then(() =>
+    setTimeout(reveal, reduceMotion ? 0 : 350)
+  );
+  setTimeout(reveal, 2500); // fallback
 
   /* ---------- Nav ---------- */
   const nav = document.getElementById("nav");
@@ -81,51 +83,16 @@
     );
   }
 
-  /* ---------- Hero sparks (forge embers) ---------- */
-  const canvas = document.getElementById("sparks");
-  const ctx = canvas.getContext("2d");
-  let W, H, DPR, sparks = [];
-  const resize = () => {
-    DPR = Math.min(window.devicePixelRatio || 1, 2);
-    W = canvas.clientWidth;
-    H = canvas.clientHeight;
-    canvas.width = W * DPR;
-    canvas.height = H * DPR;
-    ctx.setTransform(DPR, 0, 0, DPR, 0, 0);
-  };
-  const spawn = () => ({
-    x: Math.random() * W,
-    y: H + 10,
-    vx: (Math.random() - 0.5) * 0.6,
-    vy: -(0.6 + Math.random() * 1.6),
-    life: 0,
-    max: 220 + Math.random() * 260,
-    r: 0.6 + Math.random() * 1.8,
-    hue: 22 + Math.random() * 22,
-  });
-  const tick = () => {
-    ctx.clearRect(0, 0, W, H);
-    ctx.globalCompositeOperation = "lighter";
-    if (sparks.length < (W < 700 ? 45 : 90)) sparks.push(spawn());
-    sparks.forEach((s) => {
-      s.life++;
-      s.x += s.vx + Math.sin((s.life + s.max) * 0.02) * 0.25;
-      s.y += s.vy;
-      const a = Math.max(0, 1 - s.life / s.max);
-      const g = ctx.createRadialGradient(s.x, s.y, 0, s.x, s.y, s.r * 5);
-      g.addColorStop(0, `hsla(${s.hue},95%,65%,${a})`);
-      g.addColorStop(1, `hsla(${s.hue},95%,50%,0)`);
-      ctx.fillStyle = g;
-      ctx.beginPath();
-      ctx.arc(s.x, s.y, s.r * 5, 0, Math.PI * 2);
-      ctx.fill();
+  /* ---------- Hero visual: follow pointer ---------- */
+  const stage = document.querySelector(".stage");
+  if (stage && !reduceMotion && window.matchMedia("(hover: hover)").matches) {
+    document.querySelector(".hero").addEventListener("mousemove", (e) => {
+      const x = e.clientX / innerWidth - 0.5;
+      const y = e.clientY / innerHeight - 0.5;
+      stage.style.setProperty("--px", x.toFixed(3));
+      stage.style.setProperty("--py", y.toFixed(3));
     });
-    sparks = sparks.filter((s) => s.life < s.max && s.y > -20);
-    requestAnimationFrame(tick);
-  };
-  resize();
-  window.addEventListener("resize", resize);
-  if (!reduceMotion) tick();
+  }
 
   /* ---------- Enquiry form → WhatsApp ---------- */
   document.getElementById("quoteForm").addEventListener("submit", (e) => {
